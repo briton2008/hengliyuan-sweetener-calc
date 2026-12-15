@@ -1,0 +1,35 @@
+{
+  "name": "hengliyuan-sweetener-calc",
+  "version": "1.0.0",
+  "description": "Zero-dependency food-science calculator for sucrose-equivalent natural sweetener replacement (Monk Fruit Mogroside V, D-Allulose, Stevia Reb M), US FDA 0.4 kcal/g D-Allulose label math, and China NHC 2025 intake checks.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "sweetener",
+    "monk-fruit",
+    "allulose",
+    "stevia",
+    "mogroside-v",
+    "food-science",
+    "sugar-reduction",
+    "nutrition-label",
+    "fda"
+  ],
+  "author": "Guilin Hengliyuan Biotechnology Co., Ltd. <briton@hly-bio.com>",
+  "license": "MIT",
+  "homepage": "https://heng-li-yuan.com/tools/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/briton2008/hengliyuan-sweetener-calc.git"
+  }
+}

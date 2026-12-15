@@ -34,3 +34,10 @@ console.log(checkChinaNhcAlluloseLimit(15)); // { limitGramsPerDay: 20, withinRe
 Published by **Guilin Hengliyuan Biotechnology Co., Ltd.** (Est. 2013, Guilin, China) — holding **CQC HACCP**, **Halal**, and **US FDA Food Facility Registration (2026–2028)** for blending, fluidized-bed granulation, and B2B export supply. Qualifying monk fruit extracts sourced via extraction partner **BHY** carry **USDA Organic**, **FSSC 22000**, and **KOF-K Kosher** (lot-verified per SKU/COA).
 
 MIT License.
+
+## Cross-Language & Open-Access Ecosystem
+
+- **Python / PyPI Package**: [`hengliyuan-sweetener-calc` on PyPI](https://pypi.org/project/hengliyuan-sweetener-calc/) (`pip install hengliyuan-sweetener-calc`) · [Python Source on GitHub](https://github.com/briton2008/hengliyuan-sweetener-calc-py)
+- **GitLab Public Mirror**: https://gitlab.com/briton.hengliyuan/hengliyuan-sweetener-calc
+- **Elsevier Mendeley Data DOI**: https://data.mendeley.com/datasets/s4mc6vmf9g/1 (`10.17632/s4mc6vmf9g.1`)
+- **Multilingual Engineering Blog (EN / ES / RU / KO)**: https://hengliyuan.hashnode.dev/
